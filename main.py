@@ -13,10 +13,23 @@ ENTRY = (
 )
 
 
-def main():
-    output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_bytes(ENTRY.encode("utf-8"))
+def output_path() -> Path:
+    """Return entry.txt under OUTPUT_DIR, defaulting to /output."""
+    return Path(os.environ.get("OUTPUT_DIR", "/output")) / "entry.txt"
+
+
+def main() -> None:
+    """Validate the recipe and write its exact UTF-8 bytes."""
+    if not ENTRY.strip():
+        raise ValueError("Recipe text must not be empty or whitespace-only.")
+    if len(ENTRY) > 1000:
+        raise ValueError(f"Recipe text exceeds 1000 characters: {len(ENTRY)}.")
+    if ENTRY.endswith(("\n", "\r")):
+        raise ValueError("Recipe text must not end with a newline.")
+
+    path = output_path()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(ENTRY.encode("utf-8"))
 
 
 if __name__ == "__main__":
