@@ -5,11 +5,18 @@ from pathlib import Path
 
 
 ENTRY = (
-    "Black Opium-inspired light perfume\n"
-    "Buy ready-made 10% by-weight dilutions in perfumer's ethanol of each scent material below (not neat). Choose skin-use materials; check supplier leave-on limits for this formula.\n"
-    "Weigh these diluted materials: vanilla absolute 4g, black coffee absolute 3g, jasmine absolute 2g, orange blossom absolute 1g, pear accord 2g, pink pepper essential oil 1g, patchouli essential oil 1g, cedarwood essential oil 1g. Add 35g perfumer's alcohol (95-96% ethanol). Total 50g, about 60ml, with 3% aromatic material.\n"
-    "Use a 1g kitchen scale: tare a clean, dry 100ml glass bottle before each addition. Add alcohol, then dilutions; cap and swirl. Macerate capped in a cool, dark place 3 weeks; swirl daily. Let settle 48h, then decant clear perfume.\n"
-    "Keep away from flames/heat; do not ingest. Patch-test one drop of finished perfume on inner arm; wait 48h before wear. Rinse off and stop if red or itchy; a clear test cannot rule out allergy."
+    "Black Opium-inspired eau de parfum, 50 g (about 60 ml)\n"
+    "Buy each material as a ready-made 20% dilution in perfumer's alcohol, sold for skin use.\n"
+    "Top: pear accord 4 g, pink pepper oil 3 g, orange blossom absolute 3 g.\n"
+    "Heart: coffee absolute 7 g, jasmine absolute 4 g.\n"
+    "Base: vanilla absolute 9 g, patchouli oil 4 g, Virginia cedarwood oil 3 g.\n"
+    "Then perfumer's alcohol (95% ethanol) 13 g. About 15% aromatics.\n"
+    "1. Set a clean, dry 100 ml glass bottle on a kitchen scale; tare before each addition.\n"
+    "2. Weigh in the dilutions, then the alcohol. Cap and swirl 30 seconds.\n"
+    "3. Macerate 4 weeks in a cool, dark cupboard, swirling twice a week.\n"
+    "4. Chill 24 hours, pour through an unbleached coffee filter into a spray bottle.\n"
+    "Safety: work away from flames; do not ingest; keep from children. Patch-test one spray on the inner arm, "
+    "wait 48 hours, and do not wear it if redness or itching appears."
 )
 
 
